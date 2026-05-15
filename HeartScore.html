@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<!-- saved from url=(0073)https://heartscore.escardio.org/Calculate/quickcalculator.aspx?model=high -->
+<html><script async="" src="./HeartScore_files/gtm.js.download"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/content/location/location.js" id="eppiocemhmnlbhjplcgkofciiegomcon"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/extend-native-history-api.js"></script><script src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/libs/requests.js"></script><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style id="yt-blacklist-styles">#shorts-inner-container > .ytd-shorts:has(> .ytd-reel-video-renderer > ytd-ad-slot-renderer), .grid.ytd-browse > #primary > .style-scope > .ytd-rich-grid-renderer > .ytd-rich-grid-renderer > .ytd-ad-slot-renderer, .ytd-rich-item-renderer.style-scope > .ytd-rich-item-renderer > .ytd-ad-slot-renderer.style-scope, .ytd-watch-flexy > .ytd-watch-next-secondary-results-renderer > ytd-ad-slot-renderer.ytd-watch-next-secondary-results-renderer, .ytd-watch-flexy > ytd-merch-shelf-renderer > #main.ytd-merch-shelf-renderer, .ytp-ad-action-interstitial-background-container, .ytp-ad-action-interstitial-slot, .ytp-ad-image-overlay, .ytp-ad-overlay-container, .ytp-ad-progress, .ytp-ad-progress-list, .ytp-suggested-action > .ytp-suggested-action-badge, YTM-PROMOTED-VIDEO-RENDERER, [class*="ytd-display-ad-"], [layout*="display-ad-"], a[href^="http://www.youtube.com/cthru?"], a[href^="https://www.youtube.com/cthru?"], ytd-action-companion-ad-renderer, ytd-ad-slot-renderer, ytd-banner-promo-renderer, ytd-compact-promoted-video-renderer, ytd-companion-slot-renderer, ytd-display-ad-renderer, ytd-item-section-renderer > .ytd-item-section-renderer > ytd-ad-slot-renderer.style-scope, ytd-promoted-sparkles-text-search-renderer, ytd-promoted-sparkles-web-renderer, ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer), ytd-search-pyv-renderer, ytd-single-option-survey-renderer, ytd-video-masthead-ad-advertiser-info-renderer, ytd-video-masthead-ad-v3-renderer, ytd-ads-engagement-panel-content-renderer, .ytp-ad-module, .ytp-ad-player-overlay-layout, .ytp-paid-content-overlay, tp-yt-paper-toast, #masthead-ad, ytd-page-top-ad-layout-renderer, ytd-in-feed-ad-layout-renderer, #player-ads ytd-ad-slot-renderer, ytd-reel-video-renderer:has(ytd-ad-slot-renderer), reels-ad-metadata-view-model {display:none !important; visibility:hidden !important; opacity:0 !important;position:absolute !important; width:0px !important; height:0px !important;}</style><script bis_use="true" type="text/javascript" charset="utf-8" data-bis-config="{&quot;blacklistIframeSrc&quot;:[&quot;facebook.com/&quot;,&quot;twitter.com/&quot;,&quot;youtube-nocookie.com/embed/&quot;,&quot;//vk.com/&quot;,&quot;//www.vk.com/&quot;,&quot;linkedin.com/&quot;,&quot;//www.linkedin.com/&quot;,&quot;//instagram.com/&quot;,&quot;//www.instagram.com/&quot;,&quot;//www.google.com/recaptcha/api2/&quot;,&quot;//www.google.com/recaptcha/enterprise/anchor&quot;,&quot;//hangouts.google.com/webchat/&quot;,&quot;//www.google.com/calendar/&quot;,&quot;//www.google.com/maps/embed&quot;,&quot;spotify.com/&quot;,&quot;soundcloud.com/&quot;,&quot;//player.vimeo.com/&quot;,&quot;//disqus.com/&quot;,&quot;//tgwidget.com/&quot;,&quot;//js.driftt.com/&quot;,&quot;friends2follow.com&quot;,&quot;/widget&quot;,&quot;login&quot;,&quot;//video.bigmir.net/&quot;,&quot;blogger.com&quot;,&quot;//smartlock.google.com/&quot;,&quot;//keep.google.com/&quot;,&quot;/web.tolstoycomments.com/&quot;,&quot;moz-extension://&quot;,&quot;chrome-extension://&quot;,&quot;/auth/&quot;,&quot;//analytics.google.com/&quot;,&quot;adclarity.com&quot;,&quot;paddle.com/checkout&quot;,&quot;hcaptcha.com&quot;,&quot;recaptcha.net&quot;,&quot;2captcha.com&quot;,&quot;accounts.google.com&quot;,&quot;www.google.com/shopping/customerreviews&quot;,&quot;buy.tinypass.com&quot;,&quot;gstatic.com&quot;,&quot;secureir.ebaystatic.com&quot;,&quot;docs.google.com&quot;,&quot;contacts.google.com&quot;,&quot;github.com&quot;,&quot;mail.google.com&quot;,&quot;chat.google.com&quot;,&quot;audio.xpleer.com&quot;,&quot;keepa.com&quot;,&quot;static.xx.fbcdn.net&quot;,&quot;sas.selleramp.com&quot;,&quot;1plus1.video&quot;,&quot;console.googletagservices.com&quot;,&quot;//lnkd.demdex.net/&quot;,&quot;//radar.cedexis.com/&quot;,&quot;//li.protechts.net/&quot;,&quot;challenges.cloudflare.com/&quot;,&quot;ogs.google.com&quot;,&quot;//www.ukrnafta.com/data/map/&quot;,&quot;//maps.google.com/maps&quot;,&quot;//www.openstreetmap.org/export/embed.html&quot;,&quot;//www.google.com/maps/d/u/3/embed&quot;,&quot;//itm.ebaydesc.com/itmdesc&quot;,&quot;//books.google.com/books&quot;,&quot;//embed.podcasts.apple.com&quot;,&quot;//www.paypal.com/smartchat&quot;,&quot;//www.centurylink.com/assets/includes/common/sfChatiFrame.html&quot;,&quot;//macmillan-prod-gen.ada.support/embed&quot;,&quot;//macmillan-prod-gen.ada.support/chat&quot;,&quot;//ctl-consumer.my.site.com/&quot;],&quot;whitelistDomainsForPostBody&quot;:[&quot;youtube.com&quot;]}" data-dynamic-id="37bcad5e-91f0-45a4-8ec2-7740cdfb10d4" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/200.js"></script><title>
+	HeartScore
+</title>
+
+<!-- Global site tag (gtag.js) - Google Analytics Heartscore Property -->
+<script async="" src="./HeartScore_files/js"></script>
+
+<script src="./HeartScore_files/jquery-3.2.1.min.js.download"></script>
+
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'UA-6479927-1');
+</script>
+<!-- End Global site tag (gtag.js) - Google Analytics Heartscore Property -->
+    
+<!-- Google Tag Manager - Heartscore Property -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window, document, 'script', 'dataLayer','GTM-T6GS8K');</script>
+<!-- End Google Tag Manager - Heartscore Property -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="description" content="Website description">
+<meta name="robots" content="noindex, nofollow">
+<!-- change into index, follow -->
+<link rel="stylesheet" href="./HeartScore_files/all.css" type="text/css" media="all">
+<!-- inject:css -->
+<link rel="stylesheet" href="./HeartScore_files/bootstrap.min.css" type="text/css" media="all">
+<link rel="stylesheet" href="./HeartScore_files/main.css" type="text/css" media="all">
+<link rel="stylesheet" href="./HeartScore_files/esc.css" type="text/css" media="all">
+<link rel="stylesheet" href="./HeartScore_files/print.css" type="text/css" media="print">
+<!-- endinject -->
+<script bis_use="true" type="text/javascript" charset="utf-8" nonce="" data-dynamic-id="37bcad5e-91f0-45a4-8ec2-7740cdfb10d4" src="chrome-extension://eppiocemhmnlbhjplcgkofciiegomcon/executors/101.js"></script><style id="_goober"> @keyframes go2264125279{from{transform:scale(0) rotate(45deg);opacity:0;}to{transform:scale(1) rotate(45deg);opacity:1;}}@keyframes go3020080000{from{transform:scale(0);opacity:0;}to{transform:scale(1);opacity:1;}}@keyframes go463499852{from{transform:scale(0) rotate(90deg);opacity:0;}to{transform:scale(1) rotate(90deg);opacity:1;}}@keyframes go1268368563{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}@keyframes go1310225428{from{transform:scale(0) rotate(45deg);opacity:0;}to{transform:scale(1) rotate(45deg);opacity:1;}}@keyframes go651618207{0%{height:0;width:0;opacity:0;}40%{height:0;width:6px;opacity:1;}100%{opacity:1;height:10px;}}@keyframes go901347462{from{transform:scale(0.6);opacity:0.4;}to{transform:scale(1);opacity:1;}}.go4109123758{z-index:9999;}.go4109123758 > *{pointer-events:auto;}</style><style type="text/css">#tudienjp * :not(svg,path){all:revert}#tudienjp svg{width:auto!important}#tudienjp{font-size:18px!important;font-family:Arial,ヒラギノ角ゴ Pro W3,Hiragino Kaku Gothic Pro,Osaka,メイリオ,Meiryo,ＭＳ Ｐゴシック,MS PGothic,sans-serif!important;color:#000!important;line-height:1.5!important;text-align:left!important}#tudienjp .o-result-item{line-height:1.5;display:block;margin-right:0;cursor:pointer}#tudienjp .o-result-item:hover{border-color:#c6d6ef!important}#tudienjp .o-selected-result{max-height:300px;overflow-y:scroll}#tudienjp .o-selected-result::-webkit-scrollbar{width:13px}#tudienjp .o-selected-result::-webkit-scrollbar-thumb{border-radius:10px;-webkit-box-shadow:inset 3px 0 0 3px #fff;background:rgba(0,0,0,.2)}#tudienjp .o-pop-nav div{font-size:14px;padding:3.2px 8px}#tudienjp .o-pop-speak{margin-top:5px;margin-right:8px;font-size:16px;cursor:pointer}#tudienjp .o-search-mobile{z-index:2147483647;position:absolute;cursor:pointer;display:none}#tudienjp .o-popup-tag{z-index:99999;position:absolute;display:none;padding:10px 5px 10px 10px}#tudienjp .o-bg-white{background-color:#fff!important}#tudienjp .o-border{border:1px solid #dee2e6!important}#tudienjp .o-rounded{border-radius:4px!important}#tudienjp .o-shadow{box-shadow:0 8px 16px rgba(0,0,0,.15)!important}#tudienjp .o-btn-close{box-sizing:content-box;width:16px;height:16px;padding:4px 4px;color:#000;background:transparent url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M.293.293a1 1 0 011.414 0L8 6.586 14.293.293a1 1 0 111.414 1.414L9.414 8l6.293 6.293a1 1 0 01-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 01-1.414-1.414L6.586 8 .293 1.707a1 1 0 010-1.414z'/%3E%3C/svg%3E") 50%/16px auto no-repeat;border:0;border-radius:4px;opacity:.5;cursor:pointer}#tudienjp .o-btn-close:hover{opacity:.75}#tudienjp .o-me-1{margin-right:4px!important}#tudienjp .o-end-0{right:0!important}#tudienjp .o-top-0{top:0!important}#tudienjp .o-position-absolute{position:absolute!important}#tudienjp ul{padding-left:32px;display:block;list-style-type:disc;-webkit-margin-before:16px;margin-block-start:16px;-webkit-margin-after:16px;margin-block-end:16px;-webkit-margin-start:0;margin-inline-start:0;-webkit-margin-end:0;margin-inline-end:0;-webkit-padding-start:40px;padding-inline-start:40px}#tudienjp .o-pt-1{padding-top:4px!important}#tudienjp .mark,#tudienjp mark{padding:0!important;background:linear-gradient(transparent 60%,#ff6 0)!important}#tudienjp .o-mt-1{margin-top:4px!important}#tudienjp .o-p-2{padding:8px!important}#tudienjp .o-mb-1{margin-bottom:4px!important}#tudienjp .o-border-3{border-width:3px!important}#tudienjp .o-text-secondary{color:#6c757d!important}#tudienjp .o-text-primary{cursor:pointer;color:#0d6efd}#tudienjp .o-text-primary:hover{text-decoration:underline}#tudienjp .o-w-100{width:100%!important}#tudienjp .o-link-danger{color:#dc3545}#tudienjp .o-link-danger:hover{color:#0d6efd}#tudienjp .o-link-ah:hover{color:#dc3545}#tudienjp .o-text-decoration-none{text-decoration:none!important}#tudienjp .o-fs-6,#tudienjp .o-small{font-size:16px!important}#tudienjp .o-ms-1{margin-left:4px!important}#tudienjp .o-mt-2{margin-top:8px!important}#tudienjp .o-float-start{float:left!important}#tudienjp label{display:inline-block}#tudienjp .o-float-end{float:right!important}#tudienjp .o-link-secondary{color:#6c757d!important}#tudienjp .o-result-item .o-inflect{font-size:14px;color:#666;overflow:hidden;text-overflow:ellipsis}#tudienjp .o-nav-tabs{border-bottom:1px solid #dee2e6}#tudienjp .o-nav{display:flex;flex-wrap:wrap;padding-left:0;margin-bottom:0;list-style:none}#tudienjp ul{margin-top:0;margin-bottom:16px}#tudienjp li{display:list-item;text-align:-webkit-match-parent}#tudienjp .o-nav-tabs .o-nav-item.show .o-nav-link,#tudienjp .o-nav-tabs .o-nav-link.o-active{color:#495057;background-color:#fff;border-color:#dee2e6 #dee2e6 #fff}#tudienjp .o-nav-link{display:block;padding:8px 16px;color:#0d6efd;text-decoration:none;transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out;cursor:pointer}#tudienjp .o-nav-tabs .o-nav-link{margin-bottom:-1px;background:0 0;border:1px solid transparent;border-top-left-radius:4px;border-top-right-radius:4px;line-height:1.5}#tudienjp svg:not(:host).o-svg-inline--fa,#tudienjp svg:not(:root).o-svg-inline--fa{overflow:visible;box-sizing:content-box}#tudienjp .o-svg-inline--fa{display:inline-block;height:16px;overflow:visible;vertical-align:-2px}#tudienjp .o-form-check{font-size:16px;font-weight:400;line-height:1.5;color:#212529;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;box-sizing:border-box;display:block;min-height:1.5rem;padding-left:1.5em;margin-bottom:0}#tudienjp .o-form-check-input{box-sizing:border-box;margin:0;font-family:inherit;font-size:inherit;line-height:inherit;width:1em;height:1em;margin-top:.25em;vertical-align:top;background-color:#fff;background-repeat:no-repeat;background-position:50%;background-size:contain;border:1px solid rgba(0,0,0,.25);-webkit-appearance:none;-moz-appearance:none;appearance:none;-webkit-print-color-adjust:exact;float:left;margin-left:-1.5em;border-radius:.25em}#tudienjp .o-form-check-input:before{content:""}#tudienjp .o-form-check-input:checked[type=checkbox]{background-color:#0d6efd;border-color:#0d6efd;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10l3 3 6-6'/%3E%3C/svg%3E")}#tudienjp del{color:#6c757d!important}</style><style id="mttstyle">
+    #mttContainer {
+      left: 0 !important;
+      top: 0 !important;
+      position: fixed !important;
+      z-index: 100000200 !important;
+      width: 1000px !important;
+      margin-left: -500px !important;
+      background-color: #00000000  !important;
+      pointer-events: none !important;
+    }
+    .bootstrapiso .tooltip {
+      width:auto  !important;
+      height:auto  !important;
+      background:transparent  !important;
+      border:none !important;
+      border-radius: 0px !important;
+      visibility: visible  !important;
+      pointer-events: none !important;
+    }
+    .bootstrapiso .tooltip-inner {
+      font-size: 14px  !important;
+      max-width: 200px  !important;
+      text-align: center !important;
+      backdrop-filter: blur(15px)  !important; 
+      background-color: #e6f9ff !important;
+      color: #000 !important;
+      border-radius: .25rem !important;
+      pointer-events: none !important;
+    }
+    .bootstrapiso .arrow::before {
+      border-top-color: #b3ecff !important;
+      border-bottom-color: #b3ecff !important;
+    }
+    </style></head>
+<body __processed_6e10b72b-9347-4e35-8370-cc72a1ca0c3b__="true" bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJkaXNhYmxlZCIsIkxJTktFRElOIjoiZW5hYmxlZCIsIkNPTkZJRyI6ImRpc2FibGVkIn0sInZlcnNpb24iOiIyLjAuNDciLCJzY29yZSI6MjAwNDcwfV0=">
+    
+
+<!-- Google Tag Manager (noscript) - Heartscore Property -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6GS8K"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) - Heartscore Property -->
+
+
+    <form name="aspnetForm" method="post" action="https://heartscore.escardio.org/Calculate/quickcalculator.aspx?model=high" onsubmit="javascript:return WebForm_OnSubmit();" id="aspnetForm">
+<div bis_skin_checked="1">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="">
+<input type="hidden" name="__LASTFOCUS" id="__LASTFOCUS" value="">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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b2wgYmV0d2VlbiAzIGFuZCA2LjkgbW1vbC9MICgxMTUgLSAyNjYgbWcvZEwpLiBQbGVhc2Ugbm90ZSB0aGF0IHBhdGllbnRzIHdpdGggZXhhbWluYXRpb24gZGF0YSBvdmVyIHRoZXNlIHZhbHVlIHJhbmdlIGFyZSBhdXRvbWF0aWNhbGx5IGF0IGhpZ2hlciByaXNrLiBkAgYPDxYCHwIFBkNhbmNlbGRkAgcPFgIfAgX+AUFueSBpbmZvcm1hdGlvbiBjb250YWluZWQgaGVyZWluIHNob3VsZCBub3QgYmUgdW5kZXJzdG9vZCBvciB1c2VkIGJ5IGFueSBwZXJzb24gYXMgYSBzdWJzdGl0dXRlIGZvciBvYnRhaW5pbmcgbWVkaWNhbCBhZHZpY2Ugb3IgdHJlYXRtZW50IGZyb20gYSBwaHlzaWNpYW4uIENvcHlyaWdodCB0byB0aGUgSGVhcnRTY29yZcKuIGlzIG93bmVkIHNvbGVseSBieSB0aGUgRXVyb3BlYW4gU29jaWV0eSBvZiBDYXJkaW9sb2d5IChFU0MpIC0gwqlFU0MuZAIIDw8WAh8CBQZDYW5jZWxkZAIJDw8WAh8CBfYCPHA+VGhlIFNDT1JFMiBhbmQgU0NPUkUyLU9QIGNoYXJ0cyBhcHBseSB0byBhcHBhcmVudGx5IGhlYWx0aHkgcGVvcGxlIG9ubHkuIFNDT1JFMiBhbmQgU0NPUkUyLU9QIGRvIG5vdCBhcHBseSB0byBwZXJzb25zIHdpdGggZG9jdW1lbnRlZCBhdGhlcm9zY2xlcm90aWMgY2FyZGlvdmFzY3VsYXIgZGlzZWFzZSBvciBvdGhlciBoaWdoLXJpc2sgY29uZGl0aW9ucyBzdWNoIGFzIGRpYWJldGVzIG1lbGxpdHVzLCBmYW1pbGlhbCBoeXBlcmNob2xlc3Rlcm9sYWVtaWEsIG9yIG90aGVyIGdlbmV0aWMgb3IgcmFyZSBsaXBpZCBvciBibG9vZCBwcmVzc3VyZSBkaXNvcmRlcnMsIGNocm9uaWMga2lkbmV5IGRpc2Vhc2UgYW5kIGluIHByZWduYW50IHdvbWVuLjwvcD5kZAIKD2QWAgIBD2QWAmYPZBYCAgEPFgIfAgUQUGVyc29uYWwgZGV0YWlsc2QCCw9kFgICAQ9kFgJmD2QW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Dw8WAh8AZ2RkAgUPDxYEHwIFGiBkZW5vdGVzIGEgbWFuZGF0b3J5IGZpZWxkHwBnZGQCBw8WAh8CBYABPGZvbnQgc3R5bGU9J2ZvbnQtc2l6ZTpzbWFsbDsnPlRoZSBMREwtQyBmaWVsZCBpcyBub3QgdXNlZCBmb3IgdGhlIGNhbGN1bGF0aW9uIGJ1dCB0byB0cmlnZ2VyIEd1aWRlbGluZXMgcmVjb21tZW5kYXRpb25zLjwvZm9udD5kAg4PFgIfAGgWAgIBDw8WAh8CZWRkAgsPZBYEZg8PFgIfAGhkZAIBDw8WAh8AaGRkAg0PZBYCZg9kFgJmD2QWEmYPZBYCAgEPDxYEHwEFKi9DYWxjdWxhdGUvcXVpY2tjYWxjdWxhdG9yLmFzcHg/bW9kZWw9aGlnaB8CZWRkAgEPZBYCAgEPDxYGHghJbWFnZVVybAUmL0NhbGN1bGF0ZS9GaWxlcy9JbWFnZXMvcHJpbnRfZ3JleS5wbmcfAQUTamF2YXNjcmlwdDpwcmludCgpOx4HRW5hYmxlZGhkZAICD2QWAgIBDw8WBh8BBRNqYXZhc2NyaXB0OnByaW50KCk7HwIFBVByaW50HwloZGQCAw8WAh8AaBYCAgEPDxYEHwgFKC9DYWxjdWxhdGUvRmlsZXMvSW1hZ2VzL2FsbC1wYXRpZW50cy5wbmcfAQUkL0NhbGN1bGF0ZS9wbXNDZW50ZXIuYXNweD9tb2RlbD1oaWdoZGQCBA8WAh8AaBYCAgEPDxYEHwJlHwEFJC9DYWxjdWxhdGUvcG1zQ2VudGVyLmFzcHg/bW9kZWw9aGlnaGRkAgUPFgIfAGgWAgIBDw8WBB8BBSIvQ2FsY3VsYXRlL2RlZmF1bHQuYXNweD9tb2RlbD1oaWdoHwgFJy9DYWxjdWxhdGUvRmlsZXMvSW1hZ2VzL2FkZC1wYXRpZW50LnBuZ2RkAgYPFgIfAGgWAgIBDw8WBB8BBSIvQ2FsY3VsYXRlL2RlZmF1bHQuYXNweD9tb2RlbD1oaWdoHwIFC05ldyBwYXRpZW50ZGQCBw8WAh8AaBYCAgEPDxYCHwgFIS9DYWxjdWxhdGUvRmlsZXMvSW1hZ2VzL3NhdmUyLnBuZ2RkAggPFgIfAGgWAgIBDw8WAh8CZWRkZNqs0Ns057N7lIxBNFSZ/OwSC9+0">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="./HeartScore_files/WebResource.axd" type="text/javascript"></script>
+
+
+<script src="./HeartScore_files/ScriptResource.axd" type="text/javascript"></script>
+<script src="./HeartScore_files/ScriptResource(1).axd" type="text/javascript"></script>
+<script src="./HeartScore_files/ScriptResource(2).axd" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+</script>
+
+<div bis_skin_checked="1">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="3A330175">
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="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">
+</div>
+        
+        
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager', 'aspnetForm', ['tctl00$ContentPlaceHolder1$CalculatorsQuick1$ctl01','','tctl00$ContentPlaceHolder1$CalculatorsQuick1$ctl03','','tctl00$ContentPlaceHolder1$CalculatorsQuick1$ctl00',''], ['ctl00$ScriptManager',''], [], 1000, 'ctl00');
+//]]>
+</script>
+<input type="hidden" name="ctl00$ScriptManager" id="ctl00_ScriptManager">
+<script type="text/javascript">
+//<![CDATA[
+Sys.Application.setServerId("ctl00_ScriptManager", "ctl00$ScriptManager");
+Sys.Application._enableHistoryInScriptManager();
+//]]>
+</script>
+
+       
+        <!--  / wrapper \ -->
+        <div id="wrapper" bis_skin_checked="1">
+            <!--  / main container \ -->
+            <div id="mainCntr" bis_skin_checked="1">
+
+                
+<!--  / header container \ -->
+<header id="headerCntr" class="container">
+    <div class="header" bis_skin_checked="1">
+        <a class="logo" href="https://heartscore.escardio.org/Calculate/default.aspx?model=high">
+            <img src="./HeartScore_files/logo.png" alt=""></a>
+
+        <a href="https://heartscore.escardio.org/Calculate/quickcalculator.aspx?model=high#" class="link">
+            <img src="./HeartScore_files/eapc.jpg" alt=""></a>
+    </div>
+</header>
+<!--  \ header container / -->
+
+
+                <!--  / content container \ -->
+                <main id="contentCntr" class="container">
+
+                    
+                    
+    
+
+<script type="text/javascript">
+    function SetDateDDLs() {
+        setTimeout(doSetDDLs, 200);
+    }
+
+    function UpdateDateDDLs() {
+        setTimeout(doUpdateDDLs, 200);
+    }
+
+    function doSetDDLs() {
+        var date40 = new Date();
+        var date89 = new Date();
+
+        date40.setFullYear(date40.getFullYear() - 40);
+        date89.setFullYear(date89.getFullYear() - 89);
+
+        var yearDDL = ($("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").val() * 1);
+        var monthDDL = ($("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").val() * 1);
+
+        $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").empty();
+        $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").append("<option value='0'></option>");
+
+        for (var i = date89.getFullYear(); i <= date40.getFullYear(); i++) {
+            $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").append("<option value='" + i + "'>" + i + "</option>");
+        }
+
+        $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").val(yearDDL);
+    }
+
+    function doUpdateDDLs() {
+        var date40 = new Date();
+        var date89 = new Date();
+
+        date40.setFullYear(date40.getFullYear() - 40);
+        date89.setFullYear(date89.getFullYear() - 89);
+
+        var yearDDL = ($("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").val() * 1);
+        var monthDDL = ($("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").val() * 1);
+
+        $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").empty();
+        $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").append("<option value='0'></option>");
+
+        for (var i = date89.getFullYear(); i <= date40.getFullYear(); i++) {
+            $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").append("<option value='" + i + "'>" + i + "</option>");
+        }
+
+        $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").val(yearDDL);
+
+        if (yearDDL == date40.getFullYear()) //1983
+        {
+            $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").empty();
+            $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").append("<option value='0'></option>");
+
+            var IsOkMonth = false;
+            for (var i = 1; i < date40.getMonth() + 1; i++) {
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").append("<option value='" + i + "'>" + i + "</option>");
+                if (i == monthDDL) {
+                    IsOkMonth = true;
+                }
+            }
+            if (IsOkMonth == false && monthDDL != 0) {
+                yearDDL = 0;
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").val(yearDDL);
+                monthDDL = 0;
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").empty();
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").append("<option value='0'></option>");
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").change();
+                $("#ageModal").modal('show');
+            }
+        }
+
+        if (yearDDL == date89.getFullYear()) //1934
+        {
+            $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").empty();
+            $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").append("<option value='0'></option>");
+
+            IsOkMonth = false;
+            for (var i = date89.getMonth() + 1; i < 13; i++) {
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").append("<option value='" + i + "'>" + i + "</option>");
+                if (i == monthDDL) {
+                    IsOkMonth = true;
+                }
+            }
+
+            if (IsOkMonth == false && monthDDL != 0) {
+                yearDDL = 0;
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL").val(yearDDL);
+                monthDDL = 0;
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").empty();
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").append("<option value='0'></option>");
+                $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").change();
+                $("#ageModal").modal('show');
+            }
+        }
+
+        $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL").val(monthDDL);
+    }
+
+    function UpdateCholDDLs(item) {
+        setTimeout(doUpdateCholDDLs(item), 100);
+    }
+    function doUpdateCholDDLs(item) {
+        var totalChol = ($("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotal").find(":selected").text() * 1);
+        var hdlChol = ($("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboHDL").find(":selected").text() * 1);
+
+        var nonHdlChol = 0;
+
+        var unitsChol = "mmol/L";
+        var nonHdlCholLow = 3.0;
+        var nonHdlCholHigh = 6.9;
+        if ($('input[id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotalUnit_0"]:checked').val() == undefined) {
+            unitsChol = "mg/dl";
+            nonHdlCholLow = 115;
+            nonHdlCholHigh = 266;
+        }
+
+        if (totalChol > 0 && hdlChol > 0) {
+            nonHdlChol = (totalChol - hdlChol);
+            
+            if (nonHdlChol < nonHdlCholLow || nonHdlChol > nonHdlCholHigh) {
+                //alert('Pop=' + totalChol + '-' + hdlChol + '=' + ldlChol);
+                if (item == "HDL") {
+                    $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboHDL option:eq(0)").prop('selected', true);
+                } else {
+                    $("#ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotal option:eq(0)").prop('selected', true);
+                }
+                $("#nonHdlModal").modal('show');
+            }
+        }  
+    }
+</script>
+
+<!--  / score box \ -->
+<h2>
+    Calculate the 10-year risk of fatal and non-fatal cardiovascular disease events of your patients
+</h2>
+<h3>
+    
+</h3>
+
+<span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_Validate2021"></span>
+<!-- Modal -->
+<div class="modal fade" id="ageModal" tabindex="-1" role="dialog" aria-labelledby="ageModalLabel" aria-hidden="true" bis_skin_checked="1">
+    <div class="modal-dialog" role="document" bis_skin_checked="1">
+        <div class="modal-content" bis_skin_checked="1">
+            <div class="modal-header" bis_skin_checked="1">
+                <h5 class="modal-title" id="ageModalLabel">Warning</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <div class="modal-body" bis_skin_checked="1">
+                Age must be between 40 and 89!
+            </div>
+            <div class="modal-footer" style="justify-content: center;" bis_skin_checked="1">
+                <input type="submit" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$btnAgeWarning" value="Cancel" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_btnAgeWarning" class="btn btn-success">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="nonHdlModal" tabindex="-1" role="dialog" aria-labelledby="nonHdlModalLabel" aria-hidden="true" bis_skin_checked="1">
+    <div class="modal-dialog" role="document" bis_skin_checked="1">
+        <div class="modal-content" bis_skin_checked="1">
+            <div class="modal-header" bis_skin_checked="1">
+                <h5 class="modal-title" id="nonHdlModalLabel">Warning</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <div class="modal-body" bis_skin_checked="1">
+                HeartScore is based on the SCORE2 and SCORE2-OP Risk Charts, which evaluate CVD risk for patients between 40 and 89 years of age, with a systolic blood pressure between 100 - 200 mmHg  and a non-HDL cholesterol between 3 and 6.9 mmol/L (115 - 266 mg/dL). Please note that patients with examination data over these value range are automatically at higher risk. 
+            </div>
+            <div class="modal-footer" style="justify-content: center;" bis_skin_checked="1">
+                <input type="submit" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$btnNonHdlModal" value="Cancel" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_btnNonHdlModal" class="btn btn-success">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true" bis_skin_checked="1">
+    <div class="modal-dialog" role="document" bis_skin_checked="1">
+        <div class="modal-content" bis_skin_checked="1">
+            <div class="modal-header" bis_skin_checked="1">
+                <h5 class="modal-title" id="exampleModalLabel">Patient Data Statement</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <div class="modal-body" bis_skin_checked="1">
+                Any information contained herein should not be understood or used by any person as a substitute for obtaining medical advice or treatment from a physician. Copyright to the HeartScore® is owned solely by the European Society of Cardiology (ESC) - ©ESC.
+            </div>
+            <div class="modal-footer" style="justify-content: center;" bis_skin_checked="1">
+                <input type="submit" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$btnModalInformation" value="Cancel" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_btnModalInformation" class="btn btn-success">
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal-body" bis_skin_checked="1">
+    <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_lblApparentlyHealthy"><p>The SCORE2 and SCORE2-OP charts apply to apparently healthy people only. SCORE2 and SCORE2-OP do not apply to persons with documented atherosclerotic cardiovascular disease or other high-risk conditions such as diabetes mellitus, familial hypercholesterolaemia, or other genetic or rare lipid or blood pressure disorders, chronic kidney disease and in pregnant women.</p></span>
+</div>
+<div id="calculatorsPatient" class="scoreBoxPatient" bis_skin_checked="1">
+    <div class="block patientscore" bis_skin_checked="1">
+        <div id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_calculatorPatientName" class="scoreForm  show" bis_skin_checked="1">
+            <div id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_ctl01" bis_skin_checked="1">
+	
+                    <table style="width: 100%">
+                        <tbody><tr>
+                            <td>
+                                <b>
+                                    Personal details</b>
+                            </td>
+                            <td style="text-align: right">
+                                <button style="height: 30px; width: 30px" class="btn-sm btn-success btn-circle popover-test" data-toggle="modal" data-target="#exampleModal"><i class="fa fa-info"></i></button>
+                            </td>
+                        </tr>
+                    </tbody></table>
+                
+</div>
+        </div>
+        <div id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_calculatorPatientDetails" class="scoreForm  show" bis_skin_checked="1">
+            <div id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_ctl03" bis_skin_checked="1">
+	
+
+                    <div class="drop" bis_skin_checked="1">
+                        Birth date
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate" class="required-icon" style="color:Red;visibility:hidden;"></span>
+                    </div>
+                    <div class="inner" bis_skin_checked="1">
+                        <div class="col" bis_skin_checked="1">
+                            <select name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$monthDDL" onchange="UpdateDateDDLs();setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$CalculatorsQuick1$monthDDL\&#39;,\&#39;\&#39;)&#39;, 0)" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_monthDDL" class="month">
+		<option value="0"></option>
+		<option value="1">1</option>
+		<option value="2">2</option>
+		<option value="3">3</option>
+		<option value="4">4</option>
+		<option value="5">5</option>
+		<option value="6">6</option>
+		<option selected="selected" value="7">7</option>
+		<option value="8">8</option>
+		<option value="9">9</option>
+		<option value="10">10</option>
+		<option value="11">11</option>
+		<option value="12">12</option>
+
+	</select>
+                            <span class="align-middle">&nbsp;/&nbsp;</span>
+                            <select name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$yearDDL" onchange="UpdateDateDDLs();setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$CalculatorsQuick1$yearDDL\&#39;,\&#39;\&#39;)&#39;, 0)" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_yearDDL" class="year"><option value="0"></option><option value="1937">1937</option><option value="1938">1938</option><option value="1939">1939</option><option value="1940">1940</option><option value="1941">1941</option><option value="1942">1942</option><option value="1943">1943</option><option value="1944">1944</option><option value="1945">1945</option><option value="1946">1946</option><option value="1947">1947</option><option value="1948">1948</option><option value="1949">1949</option><option value="1950">1950</option><option value="1951">1951</option><option value="1952">1952</option><option value="1953">1953</option><option value="1954">1954</option><option value="1955">1955</option><option value="1956">1956</option><option value="1957">1957</option><option value="1958">1958</option><option value="1959">1959</option><option value="1960">1960</option><option value="1961">1961</option><option value="1962">1962</option><option value="1963">1963</option><option value="1964">1964</option><option value="1965">1965</option><option value="1966">1966</option><option value="1967">1967</option><option value="1968">1968</option><option value="1969">1969</option><option value="1970">1970</option><option value="1971">1971</option><option value="1972">1972</option><option value="1973">1973</option><option value="1974">1974</option><option value="1975">1975</option><option value="1976">1976</option><option value="1977">1977</option><option value="1978">1978</option><option value="1979">1979</option><option value="1980">1980</option><option value="1981">1981</option><option value="1982">1982</option><option value="1983">1983</option><option value="1984">1984</option><option value="1985">1985</option><option value="1986">1986</option></select>
+                        </div>
+                        <div class="col" bis_skin_checked="1">
+                            <span>
+                                ( month / year )
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="drop" bis_skin_checked="1">
+                        Sex
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender" class="required-icon" style="color:Red;visibility:hidden;"></span>
+                        <div class="radio radio2" bis_skin_checked="1">
+                            <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbGender" class="radio3"><input id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbGender_0" type="radio" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$rdbGender" value="Male" checked="checked"><label for="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbGender_0">male</label><input id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbGender_1" type="radio" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$rdbGender" value="Female" onclick="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$CalculatorsQuick1$rdbGender$1\&#39;,\&#39;\&#39;)&#39;, 0)"><label for="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbGender_1">female</label></span>
+                        </div>
+                    </div>
+
+
+                    <div class="drop" bis_skin_checked="1">
+                        <label>
+                            Systolic blood pressure:
+                        </label>
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_lblSBPE" class="description"></span>
+                        <select name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboSBP" onchange="javascript:setTimeout(&#39;WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboSBP&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))&#39;, 0)" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboSBP">
+		<option selected="selected" value="0"></option>
+		<option value="100">100</option>
+		<option value="101">101</option>
+		<option value="102">102</option>
+		<option value="103">103</option>
+		<option value="104">104</option>
+		<option value="105">105</option>
+		<option value="106">106</option>
+		<option value="107">107</option>
+		<option value="108">108</option>
+		<option value="109">109</option>
+		<option value="110">110</option>
+		<option value="111">111</option>
+		<option value="112">112</option>
+		<option value="113">113</option>
+		<option value="114">114</option>
+		<option value="115">115</option>
+		<option value="116">116</option>
+		<option value="117">117</option>
+		<option value="118">118</option>
+		<option value="119">119</option>
+		<option value="120">120</option>
+		<option value="121">121</option>
+		<option value="122">122</option>
+		<option value="123">123</option>
+		<option value="124">124</option>
+		<option value="125">125</option>
+		<option value="126">126</option>
+		<option value="127">127</option>
+		<option value="128">128</option>
+		<option value="129">129</option>
+		<option value="130">130</option>
+		<option value="131">131</option>
+		<option value="132">132</option>
+		<option value="133">133</option>
+		<option value="134">134</option>
+		<option value="135">135</option>
+		<option value="136">136</option>
+		<option value="137">137</option>
+		<option value="138">138</option>
+		<option value="139">139</option>
+		<option value="140">140</option>
+		<option value="141">141</option>
+		<option value="142">142</option>
+		<option value="143">143</option>
+		<option value="144">144</option>
+		<option value="145">145</option>
+		<option value="146">146</option>
+		<option value="147">147</option>
+		<option value="148">148</option>
+		<option value="149">149</option>
+		<option value="150">150</option>
+		<option value="151">151</option>
+		<option value="152">152</option>
+		<option value="153">153</option>
+		<option value="154">154</option>
+		<option value="155">155</option>
+		<option value="156">156</option>
+		<option value="157">157</option>
+		<option value="158">158</option>
+		<option value="159">159</option>
+		<option value="160">160</option>
+		<option value="161">161</option>
+		<option value="162">162</option>
+		<option value="163">163</option>
+		<option value="164">164</option>
+		<option value="165">165</option>
+		<option value="166">166</option>
+		<option value="167">167</option>
+		<option value="168">168</option>
+		<option value="169">169</option>
+		<option value="170">170</option>
+		<option value="171">171</option>
+		<option value="172">172</option>
+		<option value="173">173</option>
+		<option value="174">174</option>
+		<option value="175">175</option>
+		<option value="176">176</option>
+		<option value="177">177</option>
+		<option value="178">178</option>
+		<option value="179">179</option>
+		<option value="180">180</option>
+		<option value="181">181</option>
+		<option value="182">182</option>
+		<option value="183">183</option>
+		<option value="184">184</option>
+		<option value="185">185</option>
+		<option value="186">186</option>
+		<option value="187">187</option>
+		<option value="188">188</option>
+		<option value="189">189</option>
+		<option value="190">190</option>
+		<option value="191">191</option>
+		<option value="192">192</option>
+		<option value="193">193</option>
+		<option value="194">194</option>
+		<option value="195">195</option>
+		<option value="196">196</option>
+		<option value="197">197</option>
+		<option value="198">198</option>
+		<option value="199">199</option>
+		<option value="200">200</option>
+
+	</select>
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp" class="required-icon" style="color:Red;visibility:hidden;"></span>
+                        <div style="height: 6px;" bis_skin_checked="1"></div>
+                        <div style="text-align: right; height: 10px; padding-right: 20px" bis_skin_checked="1">
+                            mmHg
+                        </div>
+                    </div>
+                    <div class="drop" bis_skin_checked="1">
+                        <label>
+                            Total Cholesterol:
+                        </label>
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_lblCholE" class="description"></span>
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol" class="required-icon" style="color:Red;visibility:hidden;"></span>
+                        <div class="inner" bis_skin_checked="1">
+                            <select name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboCholTotal" onchange="UpdateCholDDLs(&#39;&#39;);setTimeout(&#39;WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboCholTotal&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))&#39;, 0)" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotal">
+		<option selected="selected" value="0.00"></option>
+		<option value="3.00">3.0</option>
+		<option value="3.10">3.1</option>
+		<option value="3.20">3.2</option>
+		<option value="3.30">3.3</option>
+		<option value="3.40">3.4</option>
+		<option value="3.50">3.5</option>
+		<option value="3.60">3.6</option>
+		<option value="3.70">3.7</option>
+		<option value="3.80">3.8</option>
+		<option value="3.90">3.9</option>
+		<option value="4.00">4.0</option>
+		<option value="4.10">4.1</option>
+		<option value="4.20">4.2</option>
+		<option value="4.30">4.3</option>
+		<option value="4.40">4.4</option>
+		<option value="4.50">4.5</option>
+		<option value="4.60">4.6</option>
+		<option value="4.70">4.7</option>
+		<option value="4.80">4.8</option>
+		<option value="4.90">4.9</option>
+		<option value="5.00">5.0</option>
+		<option value="5.10">5.1</option>
+		<option value="5.20">5.2</option>
+		<option value="5.30">5.3</option>
+		<option value="5.40">5.4</option>
+		<option value="5.50">5.5</option>
+		<option value="5.60">5.6</option>
+		<option value="5.70">5.7</option>
+		<option value="5.80">5.8</option>
+		<option value="5.90">5.9</option>
+		<option value="6.00">6.0</option>
+		<option value="6.10">6.1</option>
+		<option value="6.20">6.2</option>
+		<option value="6.30">6.3</option>
+		<option value="6.40">6.4</option>
+		<option value="6.50">6.5</option>
+		<option value="6.60">6.6</option>
+		<option value="6.70">6.7</option>
+		<option value="6.80">6.8</option>
+		<option value="6.90">6.9</option>
+		<option value="7.00">7.0</option>
+		<option value="7.10">7.1</option>
+		<option value="7.20">7.2</option>
+		<option value="7.30">7.3</option>
+		<option value="7.40">7.4</option>
+		<option value="7.50">7.5</option>
+		<option value="7.60">7.6</option>
+		<option value="7.70">7.7</option>
+		<option value="7.80">7.8</option>
+		<option value="7.90">7.9</option>
+		<option value="8.00">8.0</option>
+		<option value="8.10">8.1</option>
+		<option value="8.20">8.2</option>
+		<option value="8.30">8.3</option>
+		<option value="8.40">8.4</option>
+		<option value="8.50">8.5</option>
+		<option value="8.60">8.6</option>
+		<option value="8.70">8.7</option>
+		<option value="8.80">8.8</option>
+		<option value="8.90">8.9</option>
+		<option value="9.00">9.0</option>
+
+	</select>
+                        </div>
+                        <div class="radio radio2" style="width: 100%" bis_skin_checked="1">
+                            <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotalUnit" repeatcolumn="2"><input id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotalUnit_0" type="radio" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboCholTotalUnit" value="mmol/L" checked="checked"><label for="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotalUnit_0">mmol/L</label><input id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotalUnit_1" type="radio" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboCholTotalUnit" value="mg/dl" onclick="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboCholTotalUnit$1\&#39;,\&#39;\&#39;)&#39;, 0)"><label for="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboCholTotalUnit_1">mg/dl</label></span>
+                        </div>
+                    </div>
+                    
+                        <div class="drop hdl" bis_skin_checked="1">
+                            <label>
+                                HDL-Cholesterol
+                            </label>
+                            <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_lblHDLE" class="description"></span><span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL" class="required-icon" style="color:Red;visibility:hidden;"></span>
+                            <div class="inner" bis_skin_checked="1">
+                                <select name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboHDL" onchange="UpdateCholDDLs(&#39;HDL&#39;);setTimeout(&#39;WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboHDL&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))&#39;, 0)" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboHDL">
+		<option selected="selected" value="0.00"></option>
+		<option value="0.70">0.7</option>
+		<option value="0.80">0.8</option>
+		<option value="0.90">0.9</option>
+		<option value="1.00">1.0</option>
+		<option value="1.10">1.1</option>
+		<option value="1.20">1.2</option>
+		<option value="1.30">1.3</option>
+		<option value="1.40">1.4</option>
+		<option value="1.50">1.5</option>
+		<option value="1.60">1.6</option>
+		<option value="1.70">1.7</option>
+		<option value="1.80">1.8</option>
+		<option value="1.90">1.9</option>
+		<option value="2.00">2.0</option>
+		<option value="2.10">2.1</option>
+		<option value="2.20">2.2</option>
+		<option value="2.30">2.3</option>
+		<option value="2.40">2.4</option>
+		<option value="2.50">2.5</option>
+
+	</select>
+                            </div>
+                            <div style="height: 35px;" bis_skin_checked="1"></div>
+                            <div style="text-align: right; height: 1px; padding-right: 20px" bis_skin_checked="1">
+                                mmol/L
+                            </div>
+                        </div>
+                        <div class="drop hdl" bis_skin_checked="1">
+                            <label>
+                                LDL-Cholesterol
+                            </label>
+                            <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_lblLDLE" class="description"></span>
+                            <div class="inner" bis_skin_checked="1">
+                                <select name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboLDL" onchange="javascript:setTimeout(&#39;WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder1$CalculatorsQuick1$cboLDL&quot;, &quot;&quot;, true, &quot;&quot;, &quot;&quot;, false, true))&#39;, 0)" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cboLDL">
+		<option selected="selected" value="0.00"></option>
+		<option value="0.10">0.1</option>
+		<option value="0.20">0.2</option>
+		<option value="0.30">0.3</option>
+		<option value="0.40">0.4</option>
+		<option value="0.50">0.5</option>
+		<option value="0.60">0.6</option>
+		<option value="0.70">0.7</option>
+		<option value="0.80">0.8</option>
+		<option value="0.90">0.9</option>
+		<option value="1.00">1.0</option>
+		<option value="1.10">1.1</option>
+		<option value="1.20">1.2</option>
+		<option value="1.30">1.3</option>
+		<option value="1.40">1.4</option>
+		<option value="1.50">1.5</option>
+		<option value="1.60">1.6</option>
+		<option value="1.70">1.7</option>
+		<option value="1.80">1.8</option>
+		<option value="1.90">1.9</option>
+		<option value="2.00">2.0</option>
+		<option value="2.10">2.1</option>
+		<option value="2.20">2.2</option>
+		<option value="2.30">2.3</option>
+		<option value="2.40">2.4</option>
+		<option value="2.50">2.5</option>
+		<option value="2.60">2.6</option>
+		<option value="2.70">2.7</option>
+		<option value="2.80">2.8</option>
+		<option value="2.90">2.9</option>
+		<option value="3.00">3.0</option>
+		<option value="3.10">3.1</option>
+		<option value="3.20">3.2</option>
+		<option value="3.30">3.3</option>
+		<option value="3.40">3.4</option>
+		<option value="3.50">3.5</option>
+		<option value="3.60">3.6</option>
+		<option value="3.70">3.7</option>
+		<option value="3.80">3.8</option>
+		<option value="3.90">3.9</option>
+		<option value="4.00">4.0</option>
+		<option value="4.10">4.1</option>
+		<option value="4.20">4.2</option>
+		<option value="4.30">4.3</option>
+		<option value="4.40">4.4</option>
+		<option value="4.50">4.5</option>
+		<option value="4.60">4.6</option>
+		<option value="4.70">4.7</option>
+		<option value="4.80">4.8</option>
+		<option value="4.90">4.9</option>
+		<option value="5.00">5.0</option>
+		<option value="5.10">5.1</option>
+		<option value="5.20">5.2</option>
+		<option value="5.30">5.3</option>
+		<option value="5.40">5.4</option>
+		<option value="5.50">5.5</option>
+		<option value="5.60">5.6</option>
+		<option value="5.70">5.7</option>
+		<option value="5.80">5.8</option>
+		<option value="5.90">5.9</option>
+		<option value="6.00">6.0</option>
+		<option value="6.10">6.1</option>
+		<option value="6.20">6.2</option>
+		<option value="6.30">6.3</option>
+		<option value="6.40">6.4</option>
+		<option value="6.50">6.5</option>
+		<option value="6.60">6.6</option>
+		<option value="6.70">6.7</option>
+		<option value="6.80">6.8</option>
+		<option value="6.90">6.9</option>
+		<option value="7.00">7.0</option>
+		<option value="7.10">7.1</option>
+		<option value="7.20">7.2</option>
+		<option value="7.30">7.3</option>
+		<option value="7.40">7.4</option>
+		<option value="7.50">7.5</option>
+		<option value="7.60">7.6</option>
+		<option value="7.70">7.7</option>
+		<option value="7.80">7.8</option>
+		<option value="7.90">7.9</option>
+		<option value="8.00">8.0</option>
+		<option value="8.10">8.1</option>
+		<option value="8.20">8.2</option>
+		<option value="8.30">8.3</option>
+		<option value="8.40">8.4</option>
+		<option value="8.50">8.5</option>
+		<option value="8.60">8.6</option>
+		<option value="8.70">8.7</option>
+		<option value="8.80">8.8</option>
+		<option value="8.90">8.9</option>
+		<option value="9.00">9.0</option>
+
+	</select>
+                            </div>
+                            <div style="height: 35px;" bis_skin_checked="1"></div>
+                            <div style="text-align: right; height: 1px; padding-right: 20px" bis_skin_checked="1">
+                                mmol/L
+                            </div>
+                        </div>
+                    
+                    <div class="drop drop1" bis_skin_checked="1">
+                        <label>
+                            Current Smoker:
+                        </label>
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore" class="required-icon" style="color:Red;visibility:hidden;"></span>
+                        <div class="radio radio2" style="width: 100%" bis_skin_checked="1">
+                            <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbSmokerFullScore"><input id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbSmokerFullScore_0" type="radio" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$rdbSmokerFullScore" value="true" onclick="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$CalculatorsQuick1$rdbSmokerFullScore$0\&#39;,\&#39;\&#39;)&#39;, 0)"><label for="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbSmokerFullScore_0">Yes</label><input id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbSmokerFullScore_1" type="radio" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$rdbSmokerFullScore" value="false" onclick="javascript:setTimeout(&#39;__doPostBack(\&#39;ctl00$ContentPlaceHolder1$CalculatorsQuick1$rdbSmokerFullScore$1\&#39;,\&#39;\&#39;)&#39;, 0)"><label for="ctl00_ContentPlaceHolder1_CalculatorsQuick1_rdbSmokerFullScore_1">No</label></span>
+                        </div>
+                    </div>
+                    <div class="drop drop1" bis_skin_checked="1"></div>
+                    <div class="more" bis_skin_checked="1">
+                        <a href="javascript:void(0);" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_lnkFullScoreMoreInfo" data-toggle="tooltip" title="" data-original-title="HeartScore is based on the SCORE2 and SCORE2-OP Risk Charts, which evaluate CVD risk for patients between 40 and 89 years of age, with a systolic blood pressure between 100 - 200 mmHg  and a non-HDL cholesterol between 3 and 6.9 mmol/L (115 - 266 mg/dL). Please note that patients with examination data over these value range are automatically at higher risk. "><span class="fa fa-info-circle"></span></a>
+                        <input type="submit" name="ctl00$ContentPlaceHolder1$CalculatorsQuick1$btnCalculateFullScore" value="Calculate Risk" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder1$CalculatorsQuick1$btnCalculateFullScore&quot;, &quot;&quot;, true, &quot;vgFullScore&quot;, &quot;&quot;, false, false))" id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_btnCalculateFullScore" class="btn btn-success">
+                    </div>
+                
+</div>
+        </div>
+    </div>
+</div>
+<div class="box2" style="border-top: none;" bis_skin_checked="1">
+    <table>
+        <tbody><tr>
+            <td colspan="2" width="300px">
+                <div id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_ctl00" bis_skin_checked="1">
+	
+                        
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_lblAsterix" class="required-icon"></span>
+
+                        <span id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_lblErrorSummary" class="Error"> denotes a mandatory field</span><br>
+                        <font style="font-size:small;">The LDL-C field is not used for the calculation but to trigger Guidelines recommendations.</font>
+                    
+</div>
+            </td>
+        </tr>
+    </tbody></table>
+</div>
+<div bis_skin_checked="1">
+    
+</div>
+<div bis_skin_checked="1">
+    <table>
+        <tbody><tr>
+            <td colspan="2" width="250px" style="text-align: justify">
+                
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" width="250px" style="text-align: justify">
+                <div id="ctl00_ContentPlaceHolder1_CalculatorsQuick1_divInfoFullScore" class="infoTooltip" bis_skin_checked="1"></div>
+            </td>
+        </tr>
+    </tbody></table>
+</div>
+
+<script type="text/javascript">
+    SetDateDDLs();
+</script>
+
+
+                </main>
+                <!--  \ content container / -->
+
+                
+<!--  / footer container \ -->
+<footer id="footerCntr" class="container">
+    <div class="row footerBox" bis_skin_checked="1">
+        <div class="col-sm-12" bis_skin_checked="1">
+            <ul>
+                <li><a href="http://www.heartscore.org/en_GB/about-heartscore" target="_blank">Background</a></li>
+                <li><a href="https://www.escardio.org/Education/Practice-Tools/CVD-prevention-toolbox/SCORE-Risk-Charts" target="_blank">Score</a></li>
+                <li><a href="https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/2021-ESC-Guidelines-on-cardiovascular-disease-prevention-in-clinical-practice" target="_blank">Guidelines</a></li>
+                <li><a href="https://www.escardio.org/Sub-specialty-communities/European-Association-of-Preventive-Cardiology-(EAPC)" target="_blank">EAPC</a></li>
+                <li><a href="https://www.escardio.org/Contact?categoryid=13" target="_blank">Contact</a></li>
+            </ul>
+        </div>
+
+        <a href="https://heartscore.escardio.org/Calculate/quickcalculator.aspx?model=high#">
+            <img src="./HeartScore_files/foot-eapc.jpg" alt=""></a>
+    </div>
+</footer>
+<!--  \ footer container / -->
+
+            </div>
+            <!--  \ main container / -->
+        </div>
+        <!--  \ wrapper / -->
+
+
+        <!--
+            
+<div style="position: absolute; width: 250px; right: 460px;">
+    <div class="logged collapsed" onclick="toggleAccountMenu(this)">
+        
+        <span class="booticon-triangle-bottom visible-collapsed"></span>
+        <span class="booticon-triangle-top visible-expanded"></span>
+    </div>
+
+    <div id="account-menu" style="display: none;">
+        <ul>
+            <li><a tabindex="-1" href="/Calculate/editprofile.aspx?model=high"><span>My profile</span> </a></li>
+            <li class="divider"></li>
+            <li><a tabindex="-1" href="/Calculate/changepassword.aspx?model=high"><span>Change my password</span> </a></li>
+            <li class="divider"></li>
+            <li>
+                
+            </li>
+        </ul>
+    </div>
+</div>
+
+                <table id="ctl00_Navigation_navigationTable" border="0" cellpadding="3" class="notprinted" style="padding-left:10px;">
+	<tr>
+		<td id="ctl00_Navigation_topButtonTD" class="navigationRight">
+            <a id="ctl00_Navigation_topButton" href="/Calculate/quickcalculator.aspx?model=high"></a>
+        </td>
+		<td id="ctl00_Navigation_printLinkImgTD" class="navigationLeft">
+            <a id="ctl00_Navigation_printLinkImg" disabled="disabled"><img src="/Calculate/Files/Images/print_grey.png" alt="" style="border-width:0px;" /></a>
+        </td>
+		<td id="ctl00_Navigation_printButtonTD" class="navigationRight">
+            <a id="ctl00_Navigation_printButton" disabled="disabled">Print</a>
+        </td>
+	</tr>
+</table>
+
+
+        -->
+
+    
+<script type="text/javascript">
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate"), document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender"), document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp"), document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol"), document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL"), document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore"));
+//]]>
+</script>
+
+<script type="text/javascript">
+//<![CDATA[
+var ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate = document.all ? document.all["ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate"] : document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate");
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate.validationGroup = "vgPatient";
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate.evaluationfunction = "CustomValidatorEvaluateIsValid";
+var ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender = document.all ? document.all["ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender"] : document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender");
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender.validationGroup = "vgPatient";
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender.evaluationfunction = "CustomValidatorEvaluateIsValid";
+var ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp = document.all ? document.all["ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp"] : document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp");
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp.validationGroup = "vgFullScore";
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp.evaluationfunction = "CustomValidatorEvaluateIsValid";
+var ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol = document.all ? document.all["ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol"] : document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol");
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol.validationGroup = "vgFullScore";
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol.evaluationfunction = "CustomValidatorEvaluateIsValid";
+var ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL = document.all ? document.all["ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL"] : document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL");
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL.validationGroup = "vgFullScore";
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL.evaluationfunction = "CustomValidatorEvaluateIsValid";
+var ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore = document.all ? document.all["ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore"] : document.getElementById("ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore");
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore.validationGroup = "vgFullScore";
+ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore.evaluationfunction = "CustomValidatorEvaluateIsValid";
+//]]>
+</script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        
+document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvBirthDate'));
+}
+
+document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvGender'));
+}
+
+document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSbp'));
+}
+
+document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvChol'));
+}
+
+document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvHDL'));
+}
+
+document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore').dispose = function() {
+    Array.remove(Page_Validators, document.getElementById('ctl00_ContentPlaceHolder1_CalculatorsQuick1_cfvSmokerFullScore'));
+}
+//]]>
+</script>
+</form><iframe id="jam-coms-d198a613-cdcc-4407-86fd-a8df93fecd8c" src="./HeartScore_files/icom.html" style="display: none; width: 0px; height: 0px;" bis_size="{&quot;x&quot;:0,&quot;y&quot;:524,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:0,&quot;abs_y&quot;:524}"></iframe><iframe id="jam-ui" src="./HeartScore_files/iui.html" bis_size="{&quot;x&quot;:0,&quot;y&quot;:524,&quot;w&quot;:0,&quot;h&quot;:0,&quot;abs_x&quot;:0,&quot;abs_y&quot;:524}"></iframe>
+
+    
+
+<!-- inject:js -->
+<script src="./HeartScore_files/bootstrap.bundle.min.js.download"></script>
+<script src="./HeartScore_files/main.js.download"></script>
+<!-- endinject -->
+
+
+<div id="tudienjp" bis_skin_checked="1"><div class="o-search-mobile" style="top: 0px; left: 0px; display: none;" bis_skin_checked="1"><img alt="Từ điển JP" width="27" height="27" src="data:image/png;base64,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" style="width: 27px; height: 27px;"></div><div class="o-popup-tag o-bg-white o-border o-rounded o-shadow" style="width: 400px; top: 0px; left: 0px; display: none;" bis_skin_checked="1"><div bis_skin_checked="1"><button type="button" aria-label="Close" class="btn-sm o-btn-close o-position-absolute o-top-0 o-end-0 o-mt-1 o-me-1"></button><ul role="tablist" class="o-nav o-nav-tabs o-pop-nav"><span><svg aria-hidden="true" focusable="false" data-icon="volume-high" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" class="o-pop-speak o-svg-inline--fa"><path fill="currentColor" d="M533.6 32.5C598.5 85.3 640 165.8 640 256s-41.5 170.8-106.4 223.5c-10.3 8.4-25.4 6.8-33.8-3.5s-6.8-25.4 3.5-33.8C557.5 398.2 592 331.2 592 256s-34.5-142.2-88.7-186.3c-10.3-8.4-11.8-23.5-3.5-33.8s23.5-11.8 33.8-3.5zM473.1 107c43.2 35.2 70.9 88.9 70.9 149s-27.7 113.8-70.9 149c-10.3 8.4-25.4 6.8-33.8-3.5s-6.8-25.4 3.5-33.8C475.3 341.3 496 301.1 496 256s-20.7-85.3-53.2-111.8c-10.3-8.4-11.8-23.5-3.5-33.8s23.5-11.8 33.8-3.5zm-60.5 74.5C434.1 199.1 448 225.9 448 256s-13.9 56.9-35.4 74.5c-10.3 8.4-25.4 6.8-33.8-3.5s-6.8-25.4 3.5-33.8C393.1 284.4 400 271 400 256s-6.9-28.4-17.7-37.3c-10.3-8.4-11.8-23.5-3.5-33.8s23.5-11.8 33.8-3.5zM301.1 34.8C312.6 40 320 51.4 320 64V448c0 12.6-7.4 24-18.9 29.2s-25 3.1-34.4-5.3L131.8 352H64c-35.3 0-64-28.7-64-64V224c0-35.3 28.7-64 64-64h67.8L266.7 40.1c9.4-8.4 22.9-10.4 34.4-5.3z"></path></svg></span><li role="presentation" class="o-nav-item"><div data-bs-toggle="tab" aria-selected="true" class="o-nav-link o-active" bis_skin_checked="1">Từ vựng</div></li><li role="presentation" class="o-nav-item"><div data-bs-toggle="tab" aria-selected="false" class="o-nav-link" bis_skin_checked="1">Hán tự</div></li><li role="presentation" class="o-nav-item"><div data-bs-toggle="tab" aria-selected="false" class="o-nav-link" bis_skin_checked="1">Dịch</div></li></ul><div class="o-selected-result o-pt-1" bis_skin_checked="1"><div bis_skin_checked="1"> Đang tìm kiếm ... </div><div class="o-fs-6 o-mt-2" bis_skin_checked="1" style="line-height: 1.7;"><div class="o-float-start" bis_skin_checked="1"><div class="o-form-check" bis_skin_checked="1"><input type="checkbox" id="flexCheckTudienjpLang" class="o-form-check-input"><label for="flexCheckTudienjpLang"> Tiếng Anh </label></div></div><div class="o-float-end o-me-1" bis_skin_checked="1"><a href="https://tudienjp.com/setting/" target="_blank" class="o-link-secondary o-text-decoration-none">Cài đặt</a></div></div></div></div></div></div><div id="tudienjpSetting" url="https://tudienjp.com/setting/" bis_skin_checked="1"></div><div id="tudienjpOff" bis_skin_checked="1"></div><div id="mttContainer" class="bootstrapiso notranslate" data-original-title="" title="" bis_skin_checked="1" style="transform: translate(354px, 616px);"></div></body></html>

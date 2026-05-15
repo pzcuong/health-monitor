@@ -1,0 +1,135 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-coral-50: #fef2f0;
+  --color-coral-100: #fde3de;
+  --color-coral-200: #fcc7bd;
+  --color-coral-300: #f9a08f;
+  --color-coral-400: #f27058;
+  --color-coral-500: #e8604c;
+  --color-coral-600: #d44a36;
+  --color-coral-700: #b03a2a;
+  --color-coral-800: #8d3023;
+  --color-coral-900: #6b261c;
+
+  --color-sage-50: #f0f7f2;
+  --color-sage-100: #ddeede3;
+  --color-sage-200: #bedcc7;
+  --color-sage-300: #92c4a1;
+  --color-sage-400: #6aa97e;
+  --color-sage-500: #4a8d63;
+  --color-sage-600: #3b714f;
+  --color-sage-700: #325a42;
+  --color-sage-800: #2a4937;
+  --color-sage-900: #1e3528;
+
+  --color-cream-50: #fdfcfa;
+  --color-cream-100: #faf7f3;
+  --color-cream-200: #f5f0e8;
+  --color-cream-300: #ebe4d8;
+  --color-cream-400: #d9cfc0;
+  --color-cream-500: #c4b8a5;
+
+  --color-warm-50: #faf9f7;
+  --color-warm-100: #f2efeb;
+  --color-warm-200: #e8e2da;
+  --color-warm-300: #d4cbc0;
+  --color-warm-400: #b0a598;
+  --color-warm-500: #8a7f72;
+  --color-warm-600: #6b6055;
+  --color-warm-700: #504840;
+  --color-warm-800: #363129;
+  --color-warm-900: #1f1c18;
+}
+
+:root {
+  --color-bg: #fdfcfa;
+  --color-surface: #ffffff;
+  --color-surface-hover: #faf7f3;
+  --color-border: #e8e2da;
+  --color-text: #1f1c18;
+  --color-text-secondary: #6b6055;
+  --color-text-muted: #b0a598;
+  --color-accent: #e8604c;
+  --color-accent-light: #fef2f0;
+  --color-accent-dark: #d44a36;
+  --color-success: #4a8d63;
+  --color-warning: #d4943a;
+  --color-danger: #d44a36;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Bottom nav safe area */
+.app-content {
+  padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+}
+
+/* Score ring animation */
+@keyframes score-fill {
+  from { stroke-dashoffset: var(--ring-circumference); }
+  to { stroke-dashoffset: var(--ring-offset); }
+}
+
+/* Streak flame pulse */
+@keyframes flame-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+.flame-pulse {
+  animation: flame-pulse 1.5s ease-in-out infinite;
+}
+
+/* Gentle float for hero */
+@keyframes gentle-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.gentle-float {
+  animation: gentle-float 3s ease-in-out infinite;
+}
+
+/* Tab transition */
+.tab-content-enter {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.tab-content-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.25s ease-out, transform 0.25s ease-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+/* Touch optimization */
+@media (hover: none) {
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+}

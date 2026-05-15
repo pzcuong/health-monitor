@@ -1,0 +1,76 @@
+
+jQuery(document).ready(function ($) {
+
+    async_postback_actions();
+
+    /*
+    $('#myModal').on('show.bs.modal', function (e) {
+        var loadurl = $(e.relatedTarget).data('load-url');
+        $(this).find('.modal-body').load(loadurl);
+    });
+    */
+});
+
+function async_postback_actions() {
+    $('[data-confirm]').click(function (ev) {
+        var href = $(this).attr('data-confirm-href');
+        var title = $(this).attr('data-confirm-title');
+        var ok = $(this).attr('data-confirm-ok-text');
+        var cancel = $(this).attr('data-confirm-cancel-text');
+        if (!$('#dataConfirmModal').length) {
+            //   $('body').append('<div id="dataConfirmModal" class="modal" role="dialog" aria-labelledby="dataConfirmLabel" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button><h3 id="dataConfirmLabel">Merci de confirmer</h3></div><div class="modal-body"></div><div class="modal-footer"><button class="btn" data-dismiss="modal" aria-hidden="true">Non</button><a class="btn btn-danger" id="dataConfirmOK">Oui</a></div></div></div></div>');
+            $('body').append('<div id="dataConfirmModal" class="modal fade centered-modal" role="dialog" aria-labelledby="dataConfirmLabel" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h3 id="dataConfirmLabel">' + title + '</h3><button type="button" class="close" data-dismiss="modal" aria-hidden="true"></button></div><div class="modal-body"></div><div class="modal-footer"><button class="btn btn-cancel" data-dismiss="modal" aria-hidden="true">' + cancel + '</button><a class="btn btn-success"  id="dataConfirmOK">' + ok + '</a></div></div></div></div>');
+
+        }
+
+        $('#dataConfirmModal').find('.modal-body').text($(this).attr('data-confirm'));
+        //$('#dataConfirmOK').attr('onclick','event.preventDefault();return false;');
+        //$('#dataConfirmOK').attr('href', href + ";$('#dataConfirmModal').modal('hide');return false;");
+        $('#dataConfirmOK').attr('href','javascript:void(0);');
+        $('#dataConfirmOK').attr('onclick', 'event.preventDefault();'+href + ";$('#dataConfirmModal').modal('hide');");
+        $('#dataConfirmModal').modal({
+            show: true,
+            backdrop: 'static',
+            keyboard: false
+        });
+
+        return false;
+    });
+
+    $('[data-alert]').click(function (ev) {
+        var title = $(this).attr('data-confirm-title');
+        var ok = $(this).attr('data-confirm-ok-text');
+        if (!$('#dataAlertModal').length) {
+            //   $('body').append('<div id="dataConfirmModal" class="modal" role="dialog" aria-labelledby="dataConfirmLabel" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button><h3 id="dataConfirmLabel">Merci de confirmer</h3></div><div class="modal-body"></div><div class="modal-footer"><button class="btn" data-dismiss="modal" aria-hidden="true">Non</button><a class="btn btn-danger" id="dataConfirmOK">Oui</a></div></div></div></div>');
+            $('body').append('<div id="dataAlertModal" class="modal fade centered-modal" role="dialog" aria-labelledby="dataConfirmLabel" aria-hidden="true"> <div class="vertical-alignment-helper"><div class="modal-dialog vertical-align-center"><div class="modal-content"><div class="modal-header"><h3 id="dataConfirmLabel">' + title + '</h3><button type="button" class="close" data-dismiss="modal" aria-hidden="true"></button></div><div class="modal-body"></div><div class="modal-footer"><button class="btn" data-dismiss="modal" aria-hidden="true">' + ok + '</button></div></div></div></div></div>');
+
+        }
+
+        $('#dataAlertModal').find('.modal-body').text($(this).attr('data-alert'));
+        //$('#dataConfirmOK').attr('href', href);
+        $('#dataAlertModal').modal({
+            show: true,
+            backdrop: 'static',
+            keyboard: false
+        });
+
+        return false;
+    });
+
+    $('[data-toggle="tooltip"]').tooltip();
+
+    $(".patients .btn-cancel").on('click', function (event) {
+        event.preventDefault();
+        $('.patients .dropdown-toggle').dropdown('hide');
+    });
+
+    $(document).on('click.bs.dropdown.data-api', '.keep-inside-clicks-open', function (e) {
+        e.stopPropagation();
+    });
+}
+var prm = Sys.WebForms.PageRequestManager.getInstance();
+
+prm.add_endRequest(function () {
+    // re-bind your jQuery events here
+    async_postback_actions();
+});

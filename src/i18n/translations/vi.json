@@ -1,0 +1,273 @@
+{
+	"translation": {
+		"tabs": {
+			"home": "Trang chủ",
+			"insights": "Phân tích",
+			"progress": "Tiến trình",
+			"coach": "Huấn luyện",
+			"profile": "Hồ sơ"
+		},
+		"home": {
+			"greeting": "Xin chào",
+			"title": "FutureHeart",
+			"heartScore": "Điểm sức khỏe tim",
+			"heartScoreDesc": "Đánh giá tổng quan tim mạch",
+			"younger": "trẻ hơn tuổi thật",
+			"older": "già hơn tuổi thật",
+			"heartAge": "Tuổi tim",
+			"realAge": "Tuổi thật",
+			"readiness": "Sẵn sàng hôm nay",
+			"readinessHigh": "Năng lượng tốt, sẵn sàng hoạt động",
+			"readinessMedium": "Bình thường, chú ý nghỉ ngơi",
+			"readinessLow": "Cần nghỉ ngơi thêm",
+			"today": "Hôm nay",
+			"sleep": "Giấc ngủ",
+			"steps": "Bước chân",
+			"heartRate": "Nhịp tim",
+			"stress": "Căng thẳng",
+			"goals": "Mục tiêu hôm nay"
+		},
+		"insights": {
+			"title": "Phân tích chuyên sâu",
+			"subtitle": "Hiểu rõ hơn về sức khỏe tim mạch",
+			"bodySystems": "Hệ thống cơ thể",
+			"cardio": "Tim mạch",
+			"metabolic": "Chuyển hóa",
+			"recovery": "Phục hồi",
+			"lifestyle": "Lối sống",
+			"stress": "Viêm / Căng thẳng",
+			"ageComparison": "So sánh tuổi",
+			"projection": "Dự báo tương lai",
+			"showingImproved": "Đã cải thiện",
+			"hideImproved": "Ẩn cải thiện",
+			"projectionNote": "Dự báo dựa trên mô hình ESC SCORE2, tham khảo vùng rủi ro trung bình",
+			"artery": "Mô phỏng động mạch"
+		},
+		"progress": {
+			"title": "Tiến trình",
+			"subtitle": "Theo dõi sự cải thiện theo thời gian",
+			"streaks": "Chuỗi hoạt động",
+			"best": "Kỷ lục",
+			"days": "ngày",
+			"noStreaks": "Chưa có chuỗi hoạt động nào. Bắt đầu từ hôm nay!",
+			"weeklySteps": "Bước chân tuần này",
+			"timeline": "Dòng thời gian sức khỏe",
+			"today": "Hôm nay",
+			"currentScore": "Điểm tim mạch: {{score}}",
+			"currentDesc": "Đánh giá ban đầu hoàn thành",
+			"monthGoal": "Cải thiện 5 điểm",
+			"monthDesc": "Duy trì thói quen tốt 30 ngày",
+			"yearGoal": "Điểm tim mạch trên 80",
+			"yearDesc": "Lối sống lành mạnh duy trì 1 năm",
+			"decadeGoal": "Giảm 50% rủi ro tim mạch",
+			"decadeDesc": "Mục tiêu dài hạn 10 năm",
+			"achievements": "Thành tích",
+			"firstAssessment": "Đánh giá đầu tiên",
+			"heartCheck": "Kiểm tra tim",
+			"weekStreak": "Chuỗi 7 ngày"
+		},
+		"coach": {
+			"title": "Huấn luyện viên",
+			"subtitle": "Trợ lý sức khỏe tim mạch AI",
+			"action": "Hành động",
+			"greeting": "Chào bạn! Mình cùng xem sức khỏe tim mạch của bạn nhé.",
+			"scoreSummary": "Điểm tim mạch tổng quan của bạn là {{score}}/100. Tuổi tim {{heartAge}} so với tuổi thật {{realAge}}.",
+			"riskDriver": "Yếu tố rủi ro lớn nhất hiện tại là {{risk}}. Đây là ưu tiên cần cải thiện.",
+			"quitSmoking": "Bỏ thuốc lá là điều tốt nhất bạn có thể làm cho tim. Mỗi ngày không hút thuốc, mạch máu đang phục hồi.",
+			"improveSleep": "Giấc ngủ {{hours}}h mỗi đêm chưa đủ. Cần 7-8h để tim phục hồi đầy đủ. Thử ngủ sớm hơn 30 phút.",
+			"startExercise": "Bắt đầu đi bộ 30 phút mỗi ngày. Chỉ cần đi bộ nhanh đã giảm 20% rủi ro tim mạch.",
+			"lowerLDL": "LDL {{ldl}} mmol/L đang cao. Giảm đồ ăn chiên xào, tăng chất xơ từ rau củ quả.",
+			"manageStress": "Căng thẳng kéo dài làm tăng cortisol, gây tăng huyết áp và tích mỡ bụng. Thử thiền 10 phút mỗi sáng.",
+			"goodScore": "Điểm số cho thấy bạn đang có nền tảng sức khỏe tốt. Tiếp tục duy trì!",
+			"dailyTip": "Mẹo hôm nay: uống đủ 2 lít nước giúp tuần hoàn máu tốt hơn và giảm tải cho tim."
+		},
+		"profile": {
+			"title": "Hồ sơ sức khỏe",
+			"yearsOld": "tuổi",
+			"score2": "SCORE2",
+			"tenYearRisk": "Rủi ro tim mạch 10 năm",
+			"vitals": "Chỉ số sinh tồn",
+			"labs": "Xét nghiệm",
+			"lifestyle": "Lối sống",
+			"familyHistory": "Tiền sử gia đình",
+			"yes": "Có",
+			"no": "Không",
+			"personal": "Thông tin cá nhân",
+				"low": "Thấp",
+				"moderateRisk": "Trung bình",
+				"high": "Cao",
+				"retake": "Đánh giá lại"
+		},
+		"landing": {
+			"hero": {
+				"title": "FutureMe Heart",
+				"subtitle": "Đón đọc tương lai sức khỏe tim mạch của bạn",
+				"tagline": "Biết trước rủi ro. Thay đổi ngay hôm nay.",
+				"cta": "Bắt đầu đánh giá",
+				"description": "Công cụ dự báo sức khỏe tim mạch cá nhân hóa cho người trẻ Việt Nam"
+			},
+			"features": {
+				"assessment": {
+					"title": "Đánh giá toàn diện",
+					"description": "Phân tích dựa trên chỉ số sinh tồn, xét nghiệm, và lối sống"
+				},
+				"projection": {
+					"title": "Dự báo 30 năm",
+					"description": "Xem đường đi sức khỏe tim mạch trong 3 thập kỷ tới"
+				},
+				"artery": {
+					"title": "Mô phỏng động mạch",
+					"description": "Xem trực quan tác động của lối sống lên mạch máu"
+				}
+			}
+		},
+		"assessment": {
+			"title": "Đánh giá sức khỏe tim mạch",
+			"progress": "Bước {{current}} / {{total}}",
+			"steps": {
+				"demographics": {
+					"title": "Thông tin cá nhân",
+					"description": "Một số thông tin cơ bản về bạn"
+				},
+				"vitals": {
+					"title": "Chỉ số sinh tồn",
+					"description": "Huyết áp và nhịp tim"
+				},
+				"labs": {
+					"title": "Xét nghiệm máu",
+					"description": "Mỡ máu và đường huyết"
+				},
+				"lifestyle": {
+					"title": "Lối sống",
+					"description": "Thuốc lá, rượu bia, tập luyện, giấc ngủ"
+				},
+				"family-history": {
+					"title": "Tiền sử gia đình",
+					"description": "Bệnh tim mạch trong gia đình"
+				},
+				"diet": {
+					"title": "Chế độ ăn",
+					"description": "Thói quen ăn uống hàng ngày"
+				}
+			},
+			"form": {
+				"age": "Tuổi",
+				"sex": "Giới tính",
+				"male": "Nam",
+				"female": "Nữ",
+				"height": "Chiều cao (cm)",
+				"weight": "Cân nặng (kg)",
+				"waist": "Vòng eo (cm)",
+				"systolicBP": "Huyết áp tâm thu (mmHg)",
+				"diastolicBP": "Huyết áp tâm trương (mmHg)",
+				"restingHR": "Nhịp tim nghỉ (bpm)",
+				"totalCholesterol": "Mỡ máu tổng (mmol/L)",
+				"ldl": "LDL - Cholesterol xấu (mmol/L)",
+				"hdl": "HDL - Cholesterol tốt (mmol/L)",
+				"glucose": "Đường huyết lúc đói (mmol/L)",
+				"hba1c": "HbA1c (%)",
+				"smokingStatus": "Tình trạng hút thuốc",
+				"never": "Không bao giờ",
+				"former": "Đã bỏ",
+				"current": "Đang hút",
+				"packYears": "Số pack-year",
+				"alcoholFrequency": "Tần suất rượu bia",
+				"occasional": "Thỉnh thoảng",
+				"regular": "Thường xuyên",
+				"heavy": "Nhiều",
+				"exerciseFrequency": "Tần suất tập thể dục",
+				"none": "Không tập",
+				"1-2": "1-2 lần/tuần",
+				"3-4": "3-4 lần/tuần",
+				"5+": "5+ lần/tuần",
+				"sleepHours": "Giấc ngủ (giờ/ngày)",
+				"stressLevel": "Mức độ căng thẳng",
+				"prematureCVD": "Có người thân bị bệnh tim mạch sớm không?",
+				"affectedRelatives": "Số người thân bị ảnh hưởng",
+				"saltIntake": "Lượng muối",
+				"low": "Ít",
+				"moderate": "Vừa phải",
+				"high": "Nhiều",
+				"fruitVegServings": "Phần rau củ quả/ngày",
+				"processedFoodFrequency": "Thức ăn chế biến sẵn",
+				"rare": "Hiếm",
+				"frequent": "Thường xuyên",
+				"daily": "Hàng ngày"
+			}
+		},
+		"dashboard": {
+			"title": "Kết quả đánh giá",
+			"greeting": "Đây là bức tranh sức khỏe tim mạch của bạn",
+			"bodyDashboard": {
+				"title": "Bảng điều khiển cơ thể",
+				"heartAge": {"title": "Tuổi tim", "description": "Tuổi tim mạch so với tuổi thật"},
+				"vesselAge": {"title": "Tuổi mạch máu", "description": "Độ tuổi hệ mạch máu"},
+				"metabolicAge": {"title": "Tuổi chuyển hóa", "description": "Tuổi quá trình trao đổi chất"},
+				"inflammation": {"title": "Điểm viêm", "description": "Mức viêm trong cơ thể"},
+				"cardiovascularScore": {"title": "Điểm tim mạch", "description": "Đánh giá tổng quan"},
+				"metabolicScore": {"title": "Điểm chuyển hóa", "description": "Rối loạn chuyển hóa"},
+				"lifestyleScore": {"title": "Điểm lối sống", "description": "Chất lượng lối sống"},
+				"recoveryScore": {"title": "Điểm phục hồi", "description": "Khả năng phục hồi"}
+			},
+			"trajectory": {
+				"title": "Đường đi sức khỏe 30 năm",
+				"noChange": "Nếu không thay đổi",
+				"improved": "Nếu cải thiện",
+				"milestone": "Cột mốc",
+				"hypertension": "Huyết áp cao",
+				"diabetes": "Tiểu đường type 2",
+				"cad": "Bệnh mạch vành"
+			},
+			"digitalTwin": {
+				"title": "Bản sao số",
+				"older": "Cơ thể bạn già hơn tuổi thật {{years}} năm",
+				"younger": "Cơ thể bạn trẻ hơn tuổi thật {{years}} năm",
+				"same": "Cơ thể bạn đồng tuổi với tuổi thật",
+				"ages": {
+					"chronological": "Tuổi thật",
+					"heart": "Tuổi tim",
+					"vessel": "Tuổi mạch",
+					"metabolic": "Tuổi chuyển hóa"
+				}
+			},
+			"artery": {
+				"title": "Mô phỏng động mạch",
+				"description": "Kéo thanh trượt để xem tác động",
+				"healthy": "Khỏe mạnh",
+				"moderate": "Bị tổn thương",
+				"severe": "Nặng",
+				"smoking": "Hút thuốc",
+				"ldl": "LDL",
+				"bmi": "BMI",
+				"bp": "Huyết áp"
+			},
+			"riskStack": {
+				"title": "Tháp rủi ro",
+				"dominant": "Rủi ro lớn nhất: {{risk}}",
+				"breakdown": "Chi tiết yếu tố rủi ro"
+			},
+			"hiddenDamage": {
+				"title": "Tổn thương ẩn",
+				"subtitle": "Một thói quen xấu kéo theo chuỗi tác hại"
+			},
+			"killer": {
+				"title": "Yếu tố nào tấn công bạn đầu tiên?",
+				"dominantRisk": "Rủi ro chính: {{risk}}",
+				"why": "Tại sao?",
+				"recommendations": "Khuyến nghị"
+			}
+		},
+		"common": {
+			"back": "Quay lại",
+			"next": "Tiếp tục",
+			"submit": "Xem kết quả",
+			"restart": "Làm lại",
+			"loading": "Đang tính toán...",
+			"good": "Tốt",
+			"moderate": "Trung bình",
+			"poor": "Kém",
+			"years": "năm",
+			"yearsOld": "tuổi"
+		}
+	}
+}
